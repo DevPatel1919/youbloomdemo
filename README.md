@@ -105,9 +105,3 @@ Run `npm test` to execute the full suite.
 - Search is performed client-side because the API returns only 10 users.
 - Detail pages fetch by route ID so direct URLs and refreshes work correctly.
 - localStorage persistence is intentionally limited to the mock authentication flag.
-
-## Limitations
-
-- Authentication is mock-only and not suitable for production use.
-- JSONPlaceholder provides static sample data, not real user accounts.
-- No backend or database is included; this is outside the scope of this exercise.
